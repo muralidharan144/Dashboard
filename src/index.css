@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Set a dark default background for the body */
+body {
+  background-color: #10062a; /* Use the custom dark-bg color */
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
